@@ -1,0 +1,79 @@
+[
+  {
+    "id": "sample_merit",
+    "name": "SAMPLE Merit Scholarship",
+    "provider": "Sample Foundation (fictional)",
+    "levels": [
+      "undergraduate"
+    ],
+    "min_percentage": 75,
+    "max_family_income": 600000,
+    "categories": null,
+    "genders": null,
+    "states": null,
+    "documents": [
+      "Marksheet",
+      "Income certificate",
+      "Aadhaar card"
+    ],
+    "benefit": "Sample benefit: 20000 rupees per year",
+    "official_url": "https://example.org/sample-merit",
+    "last_verified": "2026-01-01",
+    "source_note": "Fictional entry for development. Replace with a real scheme."
+  },
+  {
+    "id": "sample_girls_stem",
+    "name": "SAMPLE Girls in Science Scholarship",
+    "provider": "Sample Trust (fictional)",
+    "levels": [
+      "class_11_12",
+      "undergraduate"
+    ],
+    "min_percentage": 60,
+    "max_family_income": 800000,
+    "categories": null,
+    "genders": [
+      "female"
+    ],
+    "states": null,
+    "documents": [
+      "Marksheet",
+      "Income certificate",
+      "Bonafide certificate"
+    ],
+    "benefit": "Sample benefit: 15000 rupees per year",
+    "official_url": "https://example.org/sample-girls-stem",
+    "last_verified": "2026-01-01",
+    "source_note": "Fictional entry for development. Replace with a real scheme."
+  },
+  {
+    "id": "sample_state_support",
+    "name": "SAMPLE State Support Scholarship",
+    "provider": "Sample State Government (fictional)",
+    "levels": [
+      "class_11_12",
+      "undergraduate",
+      "postgraduate"
+    ],
+    "min_percentage": null,
+    "max_family_income": 250000,
+    "categories": [
+      "sc",
+      "st",
+      "obc"
+    ],
+    "genders": null,
+    "states": [
+      "Manipur"
+    ],
+    "documents": [
+      "Caste certificate",
+      "Income certificate",
+      "Residence certificate"
+    ],
+    "benefit": "Sample benefit: 10000 rupees per year",
+    "official_url": "https://example.org/sample-state-support",
+    "last_verified": "2026-01-01",
+    "source_note": "Fictional entry for development. Replace with a real scheme."
+  }
+]
